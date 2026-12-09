@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Review Buku Dasar-Dasar Bahasa Pemrograman Python</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5fb;
+    color: #263445;
+    line-height: 1.8;
+}
+
+/* HEADER */
+header {
+    background: #142d4e;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    font-size: 21px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffc857;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #142d4e, #286090);
+    color: white;
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    line-height: 1.4;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.hero button {
+    margin-top: 25px;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 25px;
+    background: #ffc857;
+    color: #142d4e;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* CONTAINER */
+.container {
+    width: 86%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.card h2 {
+    color: #173e68;
+    margin-bottom: 18px;
+    border-left: 5px solid #ffc857;
+    padding-left: 12px;
+}
+
+.card p {
+    text-align: justify;
+    margin-bottom: 13px;
+}
+
+/* FOTO BUKU */
+.cover-buku {
+    text-align: center;
+}
+
+.cover-buku img {
+    width: 230px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    margin: 15px auto;
+}
+
+.cover-buku p {
+    text-align: center;
+}
+
+/* IDENTITAS */
+.identitas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.identitas div {
+    background: #edf4fc;
+    padding: 17px;
+    border-radius: 10px;
+}
+
+.identitas strong {
+    color: #173e68;
+    display: block;
+}
+
+/* LABEL */
+.tag {
+    display: inline-block;
+    background: #e6effa;
+    color: #173e68;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+/* LIST */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .card {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2>📘 REVIEW BUKU</h2>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#identitas">Identitas</a>
+        <a href="#pendahuluan">Pendahuluan</a>
+        <a href="#bab1">Bab 1</a>
+        <a href="#kelebihan">Kelebihan</a>
+        <a href="#kesimpulan">Kesimpulan</a>
+    </nav>
+</header>
+
+<!-- HALAMAN UTAMA -->
+<section class="hero" id="beranda">
+
+    <h1>REVIEW BUKU</h1>
+
+    <h1>
+    DASAR-DASAR BAHASA PEMROGRAMAN
+    PYTHON UNTUK SAINS & NUMERIK
+    </h1>
+
+    <p>
+        Review buku karya Sigit Sugiarto dan Taufan Talib.
+        Pembahasan difokuskan pada Bab 1 halaman 9–21.
+    </p>
+
+    <button onclick="document.getElementById('identitas').scrollIntoView()">
+        Mulai Membaca
+    </button>
+
+</section>
+
+<main class="container">
+
+<!-- IDENTITAS BUKU -->
+<section class="card" id="identitas">
+
+    <span class="tag">Identitas Buku</span>
+
+    <h2>Identitas Buku</h2>
+
+    <div class="identitas">
+
+        <div>
+            <strong>Judul Buku</strong>
+            Dasar-Dasar Bahasa Pemrograman Python untuk Sains & Numerik
+        </div>
+
+        <div>
+            <strong>Penulis</strong>
+            Sigit Sugiarto dan Taufan Talib
+        </div>
+
+        <div>
+            <strong>Penerbit</strong>
+            Alfabeta, Bandung
+        </div>
+
+        <div>
+            <strong>Waktu Terbit</strong>
+            Juli 2025
+        </div>
+
+        <div>
+            <strong>Bab yang Direview</strong>
+            Bab 1
+        </div>
+
+        <div>
+            <strong>Halaman</strong>
+            9–21
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOTO SAMPUL BUKU -->
+<section class="card cover-buku">
+
+    <span class="tag">Sampul Buku</span>
+
+    <h2>Foto Buku yang Direview</h2>
+
+    <img src="buku-python.jpg"
+         alt="Sampul Buku Dasar-Dasar Bahasa Pemrograman Python untuk Sains dan Numerik"
+         onerror="this.style.display='none';document.getElementById('foto-error').style.display='block';">
+
+    <p id="foto-error" style="display:none; color:#b42318;">
+        Foto belum tersedia. Silakan upload gambar dengan nama buku-python.jpg.
+    </p>
+
+    <p>
+        <strong>
+        Dasar-Dasar Bahasa Pemrograman Python untuk Sains & Numerik
+        </strong>
+    </p>
+
+    <p>
+        Sigit Sugiarto dan Taufan Talib
+    </p>
+
+    <p>
+        Penerbit Alfabeta, Bandung – Juli 2025
+    </p>
+
+</section>
+
+<!-- PENDAHULUAN -->
+<section class="card" id="pendahuluan">
+
+    <span class="tag">Bagian 01</span>
+
+    <h2>Pendahuluan</h2>
+
+    <p>
+        Perkembangan teknologi informasi saat ini memberikan
+        pengaruh yang besar dalam kehidupan manusia. Salah satu
+        bidang yang memiliki peranan penting dalam perkembangan
+        teknologi adalah pemrograman komputer.
+    </p>
+
+    <p>
+        Pemrograman merupakan kegiatan menyusun instruksi atau
+        perintah agar komputer dapat menjalankan tugas tertentu.
+        Dengan mempelajari pemrograman, seseorang dapat melatih
+        kemampuan berpikir logis, kreatif, dan sistematis dalam
+        menyelesaikan suatu masalah.
+    </p>
+
+    <p>
+        Python merupakan salah satu bahasa pemrograman yang
+        digunakan dalam berbagai bidang, termasuk sains,
+        matematika, dan pengolahan data numerik.
+    </p>
+
+    <p>
+        Buku Dasar-Dasar Bahasa Pemrograman Python untuk Sains
+        & Numerik yang ditulis oleh Sigit Sugiarto dan Taufan
+        Talib menjadi objek pembahasan dalam review ini.
+        Review difokuskan pada Bab 1, yaitu halaman 9 sampai
+        halaman 21.
+    </p>
+
+</section>
+
+<!-- REVIEW BAB 1 -->
+<section class="card" id="bab1">
+
+    <span class="tag">Bagian 02</span>
+
+    <h2>Review Bab 1 (Halaman 9–21)</h2>
+
+    <p>
+        Bab 1 merupakan bagian awal dari buku yang menjadi
+        dasar bagi pembaca untuk mengenal pembelajaran
+        bahasa pemrograman Python.
+    </p>
+
+    <p>
+        Pemrograman memiliki hubungan erat dengan cara
+        berpikir logis dan sistematis. Dalam membuat suatu
+        program, seseorang perlu memahami permasalahan
+        terlebih dahulu, kemudian menentukan langkah-langkah
+        penyelesaian agar dapat diterapkan melalui komputer.
+    </p>
+
+    <p>
+        Python menjadi salah satu bahasa pemrograman yang
+        dapat dimanfaatkan untuk membantu menyelesaikan
+        berbagai permasalahan, khususnya yang berkaitan
+        dengan perhitungan, sains, dan numerik.
+    </p>
+
+    <p>
+        Menurut saya, mempelajari dasar-dasar bahasa
+        pemrograman Python sangat penting bagi mahasiswa.
+        Selain menambah pengetahuan tentang teknologi,
+        pembelajaran ini juga membantu meningkatkan
+        kemampuan berpikir kritis dan kemampuan
+        menyelesaikan masalah.
+    </p>
+
+    <p>
+        <strong>Catatan:</strong> Pembahasan ini merupakan
+        gambaran umum, bukan ringkasan terverifikasi dari
+        seluruh isi halaman 9–21. Materi khusus Bab 1
+        perlu disesuaikan dengan isi asli buku.
+    </p>
+
+</section>
+
+<!-- KELEBIHAN -->
+<section class="card" id="kelebihan">
+
+    <span class="tag">Bagian 03</span>
+
+    <h2>Kelebihan Buku</h2>
+
+    <ul>
+        <li>
+            Judul dan topik buku berkaitan dengan kebutuhan
+            pembelajaran teknologi saat ini.
+        </li>
+
+        <li>
+            Dapat menjadi bahan belajar bagi mahasiswa
+            yang ingin mengenal bahasa pemrograman Python.
+        </li>
+
+        <li>
+            Topik Python untuk sains dan numerik relevan
+            dengan bidang matematika.
+        </li>
+
+        <li>
+            Pembelajaran pemrograman dapat melatih
+            pola pikir logis dan sistematis.
+        </li>
+    </ul>
+
+</section>
+
+<!-- KEKURANGAN -->
+<section class="card">
+
+    <span class="tag">Bagian 04</span>
+
+    <h2>Kekurangan Buku</h2>
+
+    <ul>
+        <li>
+            Beberapa istilah pemrograman mungkin masih
+            sulit dipahami oleh pembaca pemula.
+        </li>
+
+        <li>
+            Pembaca membutuhkan latihan praktik agar
+            lebih memahami bahasa Python.
+        </li>
+
+        <li>
+            Contoh penerapan akan lebih membantu jika
+            disertai latihan yang dapat dikerjakan
+            secara mandiri.
+        </li>
+    </ul>
+
+</section>
+
+<!-- KESIMPULAN -->
+<section class="card" id="kesimpulan">
+
+    <span class="tag">Bagian 05</span>
+
+    <h2>Kesimpulan</h2>
+
+    <p>
+        Berdasarkan review yang dilakukan, buku Dasar-Dasar
+        Bahasa Pemrograman Python untuk Sains & Numerik
+        merupakan buku yang berkaitan dengan pembelajaran
+        pemrograman komputer.
+    </p>
+
+    <p>
+        Menurut saya, mempelajari bahasa pemrograman Python
+        dapat memberikan manfaat bagi mahasiswa, terutama
+        dalam memahami penggunaan teknologi untuk membantu
+        menyelesaikan permasalahan matematika dan perhitungan
+        numerik.
+    </p>
+
+    <p>
+        Oleh karena itu, buku ini dapat dijadikan sebagai
+        salah satu bahan bacaan untuk menambah pengetahuan
+        mengenai pemrograman, sekaligus mendorong mahasiswa
+        agar lebih aktif berlatih membuat program komputer.
+    </p>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>📘 REVIEW BUKU DASAR-DASAR BAHASA PEMROGRAMAN PYTHON</h3>
+
+    <p>Mata Kuliah: Pemrograman Web</p>
+
+    <p>Dibuat oleh: Adelia Dalo</p>
+
+    <p>© 2026 | Tugas Review Buku</p>
+
+</footer>
+
+</body>
+</html>
